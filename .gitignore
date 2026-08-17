@@ -1,0 +1,12 @@
+# Ignore nested git inits (internal repos inside this workspace)
+**/.git/
+
+# Rust build output
+**/target/
+
+# Generic build directories
+**/build/
+
+# Windows executables and related debug artifacts
+*.exe
+*.pdb
